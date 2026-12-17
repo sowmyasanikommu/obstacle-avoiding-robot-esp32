@@ -458,7 +458,7 @@ obstacle-avoiding-robot-esp32/
 │   └── output_demo.mp4
 │
 ├── report/
-│   └── project_documentation
+│   └── obstacle_avoiding_robot_report
 │
 ├── LICENSE
 │
